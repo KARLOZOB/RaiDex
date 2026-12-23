@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAIDEX</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Manrope:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-head" id="head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Siete Estandartes, inicio">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v9c0 6-5 10-12 13C9 28 4 24 4 18V9z" fill="none" stroke="#e3904f" stroke-width="2.2"/><path d="M16 8v17M10 13l6 5 6-5" fill="none" stroke="#ece6da" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      RAIDEX
+    </a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <ul>
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li class="has-menu" id="clanItem">
+          <button class="navbtn" id="clanBtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="clanMenu">Paises
+            <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <ul class="menu" id="clanMenu">
+            <li><a class="t-tharn" href="paises/clan-tharn.html"><i></i><span>AGUA</span><small>Habilidades ocultas</small></a></li>
+            <li><a class="t-orun" href="paises/clan-orun.html"><i></i><span>ESTRELLA</span><small>Expertas en sellos</small></a></li>
+            <li><a class="t-ysmir" href="paises/clan-ysmir.html"><i></i><span>FUEGO</span><small> Clanes legendarios</small></a></li>
+            <li><a class="t-nyx" href="paises/clan-nyx.html"><i></i><span>HIERRO</span><small>Maestors de las Espadas </small></a></li>
+            <li><a class="t-kaelor" href="paises/clan-kaelor.html"><i></i><span>RAYO</span><small>Veloces como el rayo</small></a></li>
+            <li><a class="t-selvar" href="paises/clan-selvar.html"><i></i><span>ROCA</span><small>Asesinos sigilosos</small></a></li>
+            <li><a class="t-vortha" href="paises/clan-vortha.html"><i></i><span>VIENTO</span><small>Defensores de la Justicia</small></a></li>
+          </ul>
+        </li>
+        <li><a href="galeria.html">Galería</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="view">
+  <section class="hero">
+    <img class="hero-bg" alt="" src="Imagen/paisajes/cumbres.svg">
+    <div class="hero-in">
+      <span class="eyebrow">Crónica de la frontera</span>
+      <h1>Siete clanes. Una sola frontera.</h1>
+      <p class="lede">Cada clan tiene su sello, sus jefes y sus guerreros. Recorre sus filas rango por rango y conoce las tierras que se disputan.</p>
+      <div class="hero-cta"><a class="btn primary" href="#clanes">Conocer los Paises</a><a class="btn" href="galeria.html">Ver la galería</a></div>
+      <ul class="facts">
+        <li><b>7</b><span>Paises</span></li>
+        <li><b>245</b><span>guerreros registrados</span></li>
+        <li><b>6</b><span>rangos de mando</span></li>
+        <li><b>5</b><span>Agrupáciones en la galería</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section wrap" id="clanes">
+    <div class="sec-head"><span class="eyebrow">Los Paises</span><h2 class="h-display">Elige un estandarte</h2><p class="lede">Siete linajes, siete animales de guerra. Entra en cualquiera para ver a sus señores, consejeros y soldados.</p></div>
+    <div class="roster">
+      <a class="row t-kaelor" href="paises/clan-kaelor.html"><div class="em"><img alt="Sello del Clan Kaelor" src="Imagen/clanes/rayo/sello.png" width="88" height="88"></div><div><h3>Pais del Rayo</h3><p>Veloces como el rayo.</p></div><div class="meta"><span>35 guerreros</span><span aria-hidden="true">→</span></div></a>
+      <a class="row t-vortha" href="paises/clan-vortha.html"><div class="em"><img alt="Sello del Clan Vortha" src="Imagen/clanes/viento/sello.png" width="88" height="88"></div><div><h3>Pais del Viento</h3><p>Siempre del lado de la Justicia.</p></div><div class="meta"><span>35 guerreros</span><span aria-hidden="true">→</span></div></a>
+      <a class="row t-ysmir" href="paises/clan-ysmir.html"><div class="em"><img alt="Sello del Clan Ysmir" src="Imagen/clanes/fuego/sello.png" width="88" height="88"></div><div><h3>Pais del Fuego</h3><p>Halcón de Escarcha · Desde lo alto se ve toda la guerra.</p></div><div class="meta"><span>35 guerreros</span><span aria-hidden="true">→</span></div></a>
+      <a class="row t-tharn" href="paises/clan-tharn.html"><div class="em"><img alt="Sello del Clan Tharn" src="Imagen/clanes/agua/sello.png" width="88" height="88"></div><div><h3>Pais del Agua</h3><p>Con habilidades ocultas.</p></div><div class="meta"><span>35 guerreros</span><span aria-hidden="true">→</span></div></a>
+      <a class="row t-selvar" href="paises/clan-selvar.html"><div class="em"><img alt="Sello del Clan Selvar" src="Imagen/clanes/roca/sello.png" width="88" height="88"></div><div><h3>Pais de la Roca</h3><p>Sigilosos en el ataque.</p></div><div class="meta"><span>35 guerreros</span><span aria-hidden="true">→</span></div></a>
+      <a class="row t-orun" href="paises/clan-orun.html"><div class="em"><img alt="Sello del Clan Orun" src="Imagen/clanes/estrella/sello.png" width="88" height="88"></div><div><h3>Pais de la Estrella</h3><p>León del Sol · El sol juzga a todos por igual.</p></div><div class="meta"><span>35 guerreros</span><span aria-hidden="true">→</span></div></a>
+      <a class="row t-nyx" href="paises/clan-nyx.html"><div class="em"><img alt="Sello del Clan Nyx" src="Imagen/clanes/hierro/sello.png" width="88" height="88"></div><div><h3>Pais del Hierro</h3><p>Expertos con la espada.</p></div><div class="meta"><span>35 guerreros</span><span aria-hidden="true">→</span></div></a>
+    </div>
+  </section>
+
+  <section class="section wrap flush-top">
+    <div class="split">
+      <div class="sec-head"><span class="eyebrow">Jerarquía</span><h2 class="h-display">La escalera de mando</h2><p class="lede">Todos los clanes siguen el mismo orden.</p></div>
+      <ol class="ladder">
+      <li><span class="no">1</span><div><h3>Grado Blanco</h3><p>Gobiernan el pais y deciden cuándo se pelea.</p></div><span class="n">2 por grado</span></li>
+      <li><span class="no">2</span><div><h3>Grado Azul</h3><p>Dirigen los ejércitos del pais durante la campaña</p></div><span class="n">4 por grado</span></li>
+      <li><span class="no">3</span><div><h3>Grado Amarillo</h3><p>Mandan un escuadron y responden ante un Grado Azul..</p></div><span class="n">10 por grado</span></li>
+      <li><span class="no">4</span><div><h3>Grado Rojo</h3><p>Combatientes elegidos para las misiones dificiles.</p></div><span class="n">8 por grado</span></li>
+      <li><span class="no">5</span><div><h3>Grado Verde</h3><p>La fuerza regular del pais, curtida en la frontera.</p></div><span class="n">7 por grado</span></li>
+      <li><span class="no">6</span><div><h3>Grado Naranja</h3><p>Jóvenes en entrenamiento que aún no ganan su nombre de batalla.</p></div><span class="n">4 por grado</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band">
+    <img alt="" src="Imagen/paisajes/bosque.svg">
+    <div class="band-in"><span class="eyebrow">Galería</span><h2 class="h-display">Las agrupaciones mas importantes</h2><p class="lede soft">Registro de fotos.</p><a class="btn primary" href="galeria.html">ver mas</a></div>
+  </section>
+</div>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <span>Siete Estandartes · Crónica de los clanes guerreros</span>
+    <span>Retratos, sellos y paisajes ilustrados con código.</span>
+  </div>
+</footer>
+<script src="js/menu.js"></script>
+</body>
+</html>
